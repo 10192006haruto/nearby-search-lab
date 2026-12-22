@@ -1,0 +1,4190 @@
+{
+  "places_service.proto": {
+    "revisions": [
+      {
+        "sha": "b342ceb08188900fb1d8a461ae3e6952b5a3356f",
+        "date": "2023-05-08T23:01:37Z",
+        "subject": "feat: Add sanitized protos for Places API",
+        "delta": {
+          "fields": {
+            "added": {
+              "Int32Range:1": {
+                "name": "min",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Int32Range:2": {
+                "name": "max",
+                "type": "int32",
+                "label": "optional"
+              },
+              "SearchTextRequest.RankPreference:0": {
+                "name": "RANK_PREFERENCE_UNSPECIFIED",
+                "type": "enum",
+                "label": ""
+              },
+              "SearchTextRequest.RankPreference:1": {
+                "name": "DISTANCE",
+                "type": "enum",
+                "label": ""
+              },
+              "SearchTextRequest.RankPreference:2": {
+                "name": "RELEVANCE",
+                "type": "enum",
+                "label": ""
+              },
+              "SearchTextRequest.Location:1": {
+                "name": "rectangle",
+                "type": "google.geo.type.Viewport",
+                "label": ""
+              },
+              "SearchTextRequest.Location:2": {
+                "name": "strict_restriction",
+                "type": "bool",
+                "label": ""
+              },
+              "SearchTextRequest.LocationBias:1": {
+                "name": "rectangle",
+                "type": "google.geo.type.Viewport",
+                "label": ""
+              },
+              "SearchTextRequest.LocationBias:2": {
+                "name": "circle",
+                "type": "Circle",
+                "label": ""
+              },
+              "SearchTextRequest.LocationRestriction:1": {
+                "name": "rectangle",
+                "type": "google.geo.type.Viewport",
+                "label": ""
+              },
+              "SearchTextRequest:1": {
+                "name": "text_query",
+                "type": "string",
+                "label": ""
+              },
+              "SearchTextRequest:2": {
+                "name": "language_code",
+                "type": "string",
+                "label": ""
+              },
+              "SearchTextRequest:3": {
+                "name": "region_code",
+                "type": "string",
+                "label": ""
+              },
+              "SearchTextRequest:4": {
+                "name": "rank_preference",
+                "type": "RankPreference",
+                "label": ""
+              },
+              "SearchTextRequest:5": {
+                "name": "location",
+                "type": "Location",
+                "label": ""
+              },
+              "SearchTextRequest:6": {
+                "name": "included_type",
+                "type": "string",
+                "label": ""
+              },
+              "SearchTextRequest:7": {
+                "name": "open_now",
+                "type": "bool",
+                "label": ""
+              },
+              "SearchTextRequest:8": {
+                "name": "price_range",
+                "type": "Int32Range",
+                "label": ""
+              },
+              "SearchTextRequest:9": {
+                "name": "min_rating",
+                "type": "double",
+                "label": ""
+              },
+              "SearchTextRequest:10": {
+                "name": "max_result_count",
+                "type": "int32",
+                "label": ""
+              },
+              "SearchTextRequest:11": {
+                "name": "price_levels",
+                "type": "PriceLevel",
+                "label": "repeated"
+              },
+              "SearchTextRequest:12": {
+                "name": "strict_type_filtering",
+                "type": "bool",
+                "label": ""
+              },
+              "SearchTextRequest:13": {
+                "name": "location_bias",
+                "type": "LocationBias",
+                "label": ""
+              },
+              "SearchTextRequest:14": {
+                "name": "location_restriction",
+                "type": "LocationRestriction",
+                "label": ""
+              },
+              "SearchTextResponse:1": {
+                "name": "places",
+                "type": "Place",
+                "label": "repeated"
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {
+              "SearchText": {
+                "request": "SearchTextRequest",
+                "response": "SearchTextResponse"
+              }
+            },
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/api/annotations.proto",
+          "google/api/client.proto",
+          "google/api/field_behavior.proto",
+          "google/geo/type/viewport.proto",
+          "google/maps/places/v1/geometry.proto",
+          "google/maps/places/v1/place.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "9b82d83b2f28cd9137ec9d73ddbd50104d86c3e6",
+        "date": "2023-05-11T19:42:45Z",
+        "subject": "chore: update go_package and Go importpath",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "0d6992f1ef2bd9c31a6769f9493ac11d28f7b6a0",
+        "date": "2023-10-23T20:30:22Z",
+        "subject": "feat: new features for Places GA",
+        "delta": {
+          "fields": {
+            "added": {
+              "SearchNearbyRequest.LocationRestriction:2": {
+                "name": "circle",
+                "type": "Circle",
+                "label": ""
+              },
+              "SearchNearbyRequest.RankPreference:0": {
+                "name": "RANK_PREFERENCE_UNSPECIFIED",
+                "type": "enum",
+                "label": ""
+              },
+              "SearchNearbyRequest.RankPreference:1": {
+                "name": "DISTANCE",
+                "type": "enum",
+                "label": ""
+              },
+              "SearchNearbyRequest.RankPreference:2": {
+                "name": "POPULARITY",
+                "type": "enum",
+                "label": ""
+              },
+              "SearchNearbyRequest:1": {
+                "name": "language_code",
+                "type": "string",
+                "label": ""
+              },
+              "SearchNearbyRequest:2": {
+                "name": "region_code",
+                "type": "string",
+                "label": ""
+              },
+              "SearchNearbyRequest:3": {
+                "name": "included_types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "SearchNearbyRequest:4": {
+                "name": "excluded_types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "SearchNearbyRequest:5": {
+                "name": "included_primary_types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "SearchNearbyRequest:6": {
+                "name": "excluded_primary_types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "SearchNearbyRequest:7": {
+                "name": "max_result_count",
+                "type": "int32",
+                "label": ""
+              },
+              "SearchNearbyRequest:8": {
+                "name": "location_restriction",
+                "type": "LocationRestriction",
+                "label": ""
+              },
+              "SearchNearbyRequest:9": {
+                "name": "rank_preference",
+                "type": "RankPreference",
+                "label": ""
+              },
+              "SearchNearbyResponse:1": {
+                "name": "places",
+                "type": "Place",
+                "label": "repeated"
+              },
+              "GetPhotoMediaRequest:2": {
+                "name": "max_width_px",
+                "type": "int32",
+                "label": ""
+              },
+              "GetPhotoMediaRequest:3": {
+                "name": "max_height_px",
+                "type": "int32",
+                "label": ""
+              },
+              "GetPhotoMediaRequest:4": {
+                "name": "skip_http_redirect",
+                "type": "bool",
+                "label": ""
+              },
+              "PhotoMedia:1": {
+                "name": "name",
+                "type": "string",
+                "label": ""
+              },
+              "PhotoMedia:2": {
+                "name": "photo_uri",
+                "type": "string",
+                "label": ""
+              },
+              "GetPlaceRequest:2": {
+                "name": "language_code",
+                "type": "string",
+                "label": ""
+              },
+              "GetPlaceRequest:3": {
+                "name": "region_code",
+                "type": "string",
+                "label": ""
+              }
+            },
+            "removed": {
+              "Int32Range:1": {
+                "name": "min",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Int32Range:2": {
+                "name": "max",
+                "type": "int32",
+                "label": "optional"
+              },
+              "SearchTextRequest.Location:1": {
+                "name": "rectangle",
+                "type": "google.geo.type.Viewport",
+                "label": ""
+              },
+              "SearchTextRequest.Location:2": {
+                "name": "strict_restriction",
+                "type": "bool",
+                "label": ""
+              },
+              "SearchTextRequest:5": {
+                "name": "location",
+                "type": "Location",
+                "label": ""
+              },
+              "SearchTextRequest:8": {
+                "name": "price_range",
+                "type": "Int32Range",
+                "label": ""
+              }
+            },
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {
+              "SearchNearby": {
+                "request": "SearchNearbyRequest",
+                "response": "SearchNearbyResponse"
+              },
+              "GetPhotoMedia": {
+                "request": "GetPhotoMediaRequest",
+                "response": "PhotoMedia"
+              },
+              "GetPlace": {
+                "request": "GetPlaceRequest",
+                "response": "Place"
+              }
+            },
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/api/resource.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "fe383674a9f63842ea07cd7671ca9020add41e98",
+        "date": "2023-12-07T19:16:27Z",
+        "subject": "docs: change comments for some fields in Places API",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "3049b76008977b1faa13d5c7b861c744ba4be0e4",
+        "date": "2024-02-19T01:32:30Z",
+        "subject": "feat: add AutoComplete API",
+        "delta": {
+          "fields": {
+            "added": {
+              "SearchTextRequest.EVOptions:1": {
+                "name": "minimum_charging_rate_kw",
+                "type": "double",
+                "label": ""
+              },
+              "SearchTextRequest.EVOptions:2": {
+                "name": "connector_types",
+                "type": "EVConnectorType",
+                "label": "repeated"
+              },
+              "SearchTextRequest:15": {
+                "name": "ev_options",
+                "type": "EVOptions",
+                "label": ""
+              },
+              "GetPlaceRequest:4": {
+                "name": "session_token",
+                "type": "string",
+                "label": ""
+              },
+              "AutocompletePlacesRequest.LocationBias:1": {
+                "name": "rectangle",
+                "type": "google.geo.type.Viewport",
+                "label": ""
+              },
+              "AutocompletePlacesRequest.LocationBias:2": {
+                "name": "circle",
+                "type": "Circle",
+                "label": ""
+              },
+              "AutocompletePlacesRequest.LocationRestriction:1": {
+                "name": "rectangle",
+                "type": "google.geo.type.Viewport",
+                "label": ""
+              },
+              "AutocompletePlacesRequest.LocationRestriction:2": {
+                "name": "circle",
+                "type": "Circle",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:1": {
+                "name": "input",
+                "type": "string",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:2": {
+                "name": "location_bias",
+                "type": "LocationBias",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:3": {
+                "name": "location_restriction",
+                "type": "LocationRestriction",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:4": {
+                "name": "included_primary_types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "AutocompletePlacesRequest:5": {
+                "name": "included_region_codes",
+                "type": "string",
+                "label": "repeated"
+              },
+              "AutocompletePlacesRequest:6": {
+                "name": "language_code",
+                "type": "string",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:7": {
+                "name": "region_code",
+                "type": "string",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:8": {
+                "name": "origin",
+                "type": "google.type.LatLng",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:9": {
+                "name": "input_offset",
+                "type": "int32",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:10": {
+                "name": "include_query_predictions",
+                "type": "bool",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:11": {
+                "name": "session_token",
+                "type": "string",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.StringRange:1": {
+                "name": "start_offset",
+                "type": "int32",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.StringRange:2": {
+                "name": "end_offset",
+                "type": "int32",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.FormattableText:1": {
+                "name": "text",
+                "type": "string",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.FormattableText:2": {
+                "name": "matches",
+                "type": "StringRange",
+                "label": "repeated"
+              },
+              "AutocompletePlacesResponse.Suggestion.StructuredFormat:1": {
+                "name": "main_text",
+                "type": "FormattableText",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.StructuredFormat:2": {
+                "name": "secondary_text",
+                "type": "FormattableText",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.PlacePrediction:2": {
+                "name": "place_id",
+                "type": "string",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.PlacePrediction:3": {
+                "name": "text",
+                "type": "FormattableText",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.PlacePrediction:4": {
+                "name": "structured_format",
+                "type": "StructuredFormat",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.PlacePrediction:5": {
+                "name": "types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "AutocompletePlacesResponse.Suggestion.PlacePrediction:6": {
+                "name": "distance_meters",
+                "type": "int32",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.QueryPrediction:1": {
+                "name": "text",
+                "type": "FormattableText",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion.QueryPrediction:2": {
+                "name": "structured_format",
+                "type": "StructuredFormat",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion:1": {
+                "name": "place_prediction",
+                "type": "PlacePrediction",
+                "label": ""
+              },
+              "AutocompletePlacesResponse.Suggestion:2": {
+                "name": "query_prediction",
+                "type": "QueryPrediction",
+                "label": ""
+              },
+              "AutocompletePlacesResponse:1": {
+                "name": "suggestions",
+                "type": "Suggestion",
+                "label": "repeated"
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {
+              "AutocompletePlaces": {
+                "request": "AutocompletePlacesRequest",
+                "response": "AutocompletePlacesResponse"
+              }
+            },
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/maps/places/v1/ev_charging.proto",
+          "google/type/latlng.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "828b4baa380da8c487a66bc9c54bae80d51dc974",
+        "date": "2024-03-29T19:52:27Z",
+        "subject": "docs: Fix typo in PriceLevel enum",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "5db2bbe911db5a01c6a7564f78e84f8116de91d3",
+        "date": "2024-04-08T21:40:44Z",
+        "subject": "docs: Fix designation of Text Search",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "54929cf503977e08c4d27a6c8225a4e07c5fc0b2",
+        "date": "2024-04-19T22:42:09Z",
+        "subject": "docs: slightly improved documentation for EVOptions in SearchTextRequest",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "67f6018de5b6b17f0c4d522214842a91b8fe6856",
+        "date": "2024-04-29T21:44:11Z",
+        "subject": "docs: update comment of Places API",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "badabdc603da74644f379ab4a5a35cb34eac1a27",
+        "date": "2024-05-17T17:20:43Z",
+        "subject": "feat: add `generative_summary` and `area_summary` for place summaries",
+        "delta": {
+          "fields": {
+            "added": {
+              "SearchTextResponse:3": {
+                "name": "contextual_contents",
+                "type": "ContextualContent",
+                "label": "repeated"
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/maps/places/v1/contextual_content.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "42219196a8f02e2e17198ad88f4369324dfe1f09",
+        "date": "2024-09-17T23:56:57Z",
+        "subject": "feat: add `routing_parameters` to SearchNearbyRequest and SearchTextRequest",
+        "delta": {
+          "fields": {
+            "added": {
+              "RoutingParameters:1": {
+                "name": "origin",
+                "type": "google.type.LatLng",
+                "label": ""
+              },
+              "RoutingParameters:2": {
+                "name": "travel_mode",
+                "type": "TravelMode",
+                "label": ""
+              },
+              "RoutingParameters:3": {
+                "name": "route_modifiers",
+                "type": "RouteModifiers",
+                "label": ""
+              },
+              "RoutingParameters:4": {
+                "name": "routing_preference",
+                "type": "RoutingPreference",
+                "label": ""
+              },
+              "SearchNearbyRequest:10": {
+                "name": "routing_parameters",
+                "type": "RoutingParameters",
+                "label": ""
+              },
+              "SearchNearbyResponse:2": {
+                "name": "routing_summaries",
+                "type": "RoutingSummary",
+                "label": "repeated"
+              },
+              "SearchTextRequest.SearchAlongRouteParameters:1": {
+                "name": "polyline",
+                "type": "Polyline",
+                "label": ""
+              },
+              "SearchTextRequest:16": {
+                "name": "routing_parameters",
+                "type": "RoutingParameters",
+                "label": ""
+              },
+              "SearchTextRequest:17": {
+                "name": "search_along_route_parameters",
+                "type": "SearchAlongRouteParameters",
+                "label": ""
+              },
+              "SearchTextResponse:2": {
+                "name": "routing_summaries",
+                "type": "RoutingSummary",
+                "label": "repeated"
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/maps/places/v1/polyline.proto",
+          "google/maps/places/v1/route_modifiers.proto",
+          "google/maps/places/v1/routing_preference.proto",
+          "google/maps/places/v1/routing_summary.proto",
+          "google/maps/places/v1/travel_mode.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "e7084f34ebedd95e45a67893450a304bbebab99a",
+        "date": "2024-11-08T17:05:58Z",
+        "subject": "feat: update attributes in Places API",
+        "delta": {
+          "fields": {
+            "added": {
+              "SearchTextRequest:20": {
+                "name": "include_pure_service_area_businesses",
+                "type": "bool",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:12": {
+                "name": "include_pure_service_area_businesses",
+                "type": "bool",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "280725e991516d4a0f136268faf5aa6d32d21b54",
+        "date": "2025-01-29T00:09:38Z",
+        "subject": "fix: add oauth scopes to Places proto",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "9415ba048aa587b1b2df2b96fc00aa009c831597",
+        "date": "2025-02-28T15:24:55Z",
+        "subject": "chore: update copyright year for auto-generated protos",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "f37bfb8159ea687e6c2a6b587f5cf1dada04b9f8",
+        "date": "2025-06-30T22:54:23Z",
+        "subject": "docs: clarify behavior of primary types and weekday text",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "6eead6ed94bddc12fe22189880a0b8f722c70478",
+        "date": "2026-02-12T21:21:53Z",
+        "subject": "feat: Add `googleMapsTypeLabel` field to show type information on Google Maps",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "6ee7c04a487d4667e3c27c99ec0ce94c730bc311",
+        "date": "2026-03-18T17:43:29Z",
+        "subject": "feat: add a new business status `FUTURE_OPENING` for places,",
+        "delta": {
+          "fields": {
+            "added": {
+              "SearchNearbyRequest:15": {
+                "name": "include_future_opening_businesses",
+                "type": "bool",
+                "label": ""
+              },
+              "SearchTextRequest:21": {
+                "name": "include_future_opening_businesses",
+                "type": "bool",
+                "label": ""
+              },
+              "AutocompletePlacesRequest:13": {
+                "name": "include_future_opening_businesses",
+                "type": "bool",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      }
+    ],
+    "latest": {
+      "fields": {
+        "RoutingParameters:1": {
+          "name": "origin",
+          "type": "google.type.LatLng",
+          "label": ""
+        },
+        "RoutingParameters:2": {
+          "name": "travel_mode",
+          "type": "TravelMode",
+          "label": ""
+        },
+        "RoutingParameters:3": {
+          "name": "route_modifiers",
+          "type": "RouteModifiers",
+          "label": ""
+        },
+        "RoutingParameters:4": {
+          "name": "routing_preference",
+          "type": "RoutingPreference",
+          "label": ""
+        },
+        "SearchNearbyRequest.LocationRestriction:2": {
+          "name": "circle",
+          "type": "Circle",
+          "label": ""
+        },
+        "SearchNearbyRequest.RankPreference:0": {
+          "name": "RANK_PREFERENCE_UNSPECIFIED",
+          "type": "enum",
+          "label": ""
+        },
+        "SearchNearbyRequest.RankPreference:1": {
+          "name": "DISTANCE",
+          "type": "enum",
+          "label": ""
+        },
+        "SearchNearbyRequest.RankPreference:2": {
+          "name": "POPULARITY",
+          "type": "enum",
+          "label": ""
+        },
+        "SearchNearbyRequest:1": {
+          "name": "language_code",
+          "type": "string",
+          "label": ""
+        },
+        "SearchNearbyRequest:2": {
+          "name": "region_code",
+          "type": "string",
+          "label": ""
+        },
+        "SearchNearbyRequest:3": {
+          "name": "included_types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "SearchNearbyRequest:4": {
+          "name": "excluded_types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "SearchNearbyRequest:5": {
+          "name": "included_primary_types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "SearchNearbyRequest:6": {
+          "name": "excluded_primary_types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "SearchNearbyRequest:7": {
+          "name": "max_result_count",
+          "type": "int32",
+          "label": ""
+        },
+        "SearchNearbyRequest:8": {
+          "name": "location_restriction",
+          "type": "LocationRestriction",
+          "label": ""
+        },
+        "SearchNearbyRequest:9": {
+          "name": "rank_preference",
+          "type": "RankPreference",
+          "label": ""
+        },
+        "SearchNearbyRequest:10": {
+          "name": "routing_parameters",
+          "type": "RoutingParameters",
+          "label": ""
+        },
+        "SearchNearbyRequest:15": {
+          "name": "include_future_opening_businesses",
+          "type": "bool",
+          "label": ""
+        },
+        "SearchNearbyResponse:1": {
+          "name": "places",
+          "type": "Place",
+          "label": "repeated"
+        },
+        "SearchNearbyResponse:2": {
+          "name": "routing_summaries",
+          "type": "RoutingSummary",
+          "label": "repeated"
+        },
+        "SearchTextRequest.RankPreference:0": {
+          "name": "RANK_PREFERENCE_UNSPECIFIED",
+          "type": "enum",
+          "label": ""
+        },
+        "SearchTextRequest.RankPreference:1": {
+          "name": "DISTANCE",
+          "type": "enum",
+          "label": ""
+        },
+        "SearchTextRequest.RankPreference:2": {
+          "name": "RELEVANCE",
+          "type": "enum",
+          "label": ""
+        },
+        "SearchTextRequest.LocationBias:1": {
+          "name": "rectangle",
+          "type": "google.geo.type.Viewport",
+          "label": ""
+        },
+        "SearchTextRequest.LocationBias:2": {
+          "name": "circle",
+          "type": "Circle",
+          "label": ""
+        },
+        "SearchTextRequest.LocationRestriction:1": {
+          "name": "rectangle",
+          "type": "google.geo.type.Viewport",
+          "label": ""
+        },
+        "SearchTextRequest.EVOptions:1": {
+          "name": "minimum_charging_rate_kw",
+          "type": "double",
+          "label": ""
+        },
+        "SearchTextRequest.EVOptions:2": {
+          "name": "connector_types",
+          "type": "EVConnectorType",
+          "label": "repeated"
+        },
+        "SearchTextRequest.SearchAlongRouteParameters:1": {
+          "name": "polyline",
+          "type": "Polyline",
+          "label": ""
+        },
+        "SearchTextRequest:1": {
+          "name": "text_query",
+          "type": "string",
+          "label": ""
+        },
+        "SearchTextRequest:2": {
+          "name": "language_code",
+          "type": "string",
+          "label": ""
+        },
+        "SearchTextRequest:3": {
+          "name": "region_code",
+          "type": "string",
+          "label": ""
+        },
+        "SearchTextRequest:4": {
+          "name": "rank_preference",
+          "type": "RankPreference",
+          "label": ""
+        },
+        "SearchTextRequest:6": {
+          "name": "included_type",
+          "type": "string",
+          "label": ""
+        },
+        "SearchTextRequest:7": {
+          "name": "open_now",
+          "type": "bool",
+          "label": ""
+        },
+        "SearchTextRequest:9": {
+          "name": "min_rating",
+          "type": "double",
+          "label": ""
+        },
+        "SearchTextRequest:10": {
+          "name": "max_result_count",
+          "type": "int32",
+          "label": ""
+        },
+        "SearchTextRequest:11": {
+          "name": "price_levels",
+          "type": "PriceLevel",
+          "label": "repeated"
+        },
+        "SearchTextRequest:12": {
+          "name": "strict_type_filtering",
+          "type": "bool",
+          "label": ""
+        },
+        "SearchTextRequest:13": {
+          "name": "location_bias",
+          "type": "LocationBias",
+          "label": ""
+        },
+        "SearchTextRequest:14": {
+          "name": "location_restriction",
+          "type": "LocationRestriction",
+          "label": ""
+        },
+        "SearchTextRequest:15": {
+          "name": "ev_options",
+          "type": "EVOptions",
+          "label": ""
+        },
+        "SearchTextRequest:16": {
+          "name": "routing_parameters",
+          "type": "RoutingParameters",
+          "label": ""
+        },
+        "SearchTextRequest:17": {
+          "name": "search_along_route_parameters",
+          "type": "SearchAlongRouteParameters",
+          "label": ""
+        },
+        "SearchTextRequest:20": {
+          "name": "include_pure_service_area_businesses",
+          "type": "bool",
+          "label": ""
+        },
+        "SearchTextRequest:21": {
+          "name": "include_future_opening_businesses",
+          "type": "bool",
+          "label": ""
+        },
+        "SearchTextResponse:1": {
+          "name": "places",
+          "type": "Place",
+          "label": "repeated"
+        },
+        "SearchTextResponse:2": {
+          "name": "routing_summaries",
+          "type": "RoutingSummary",
+          "label": "repeated"
+        },
+        "SearchTextResponse:3": {
+          "name": "contextual_contents",
+          "type": "ContextualContent",
+          "label": "repeated"
+        },
+        "GetPhotoMediaRequest:2": {
+          "name": "max_width_px",
+          "type": "int32",
+          "label": ""
+        },
+        "GetPhotoMediaRequest:3": {
+          "name": "max_height_px",
+          "type": "int32",
+          "label": ""
+        },
+        "GetPhotoMediaRequest:4": {
+          "name": "skip_http_redirect",
+          "type": "bool",
+          "label": ""
+        },
+        "PhotoMedia:1": {
+          "name": "name",
+          "type": "string",
+          "label": ""
+        },
+        "PhotoMedia:2": {
+          "name": "photo_uri",
+          "type": "string",
+          "label": ""
+        },
+        "GetPlaceRequest:2": {
+          "name": "language_code",
+          "type": "string",
+          "label": ""
+        },
+        "GetPlaceRequest:3": {
+          "name": "region_code",
+          "type": "string",
+          "label": ""
+        },
+        "GetPlaceRequest:4": {
+          "name": "session_token",
+          "type": "string",
+          "label": ""
+        },
+        "AutocompletePlacesRequest.LocationBias:1": {
+          "name": "rectangle",
+          "type": "google.geo.type.Viewport",
+          "label": ""
+        },
+        "AutocompletePlacesRequest.LocationBias:2": {
+          "name": "circle",
+          "type": "Circle",
+          "label": ""
+        },
+        "AutocompletePlacesRequest.LocationRestriction:1": {
+          "name": "rectangle",
+          "type": "google.geo.type.Viewport",
+          "label": ""
+        },
+        "AutocompletePlacesRequest.LocationRestriction:2": {
+          "name": "circle",
+          "type": "Circle",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:1": {
+          "name": "input",
+          "type": "string",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:2": {
+          "name": "location_bias",
+          "type": "LocationBias",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:3": {
+          "name": "location_restriction",
+          "type": "LocationRestriction",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:4": {
+          "name": "included_primary_types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "AutocompletePlacesRequest:5": {
+          "name": "included_region_codes",
+          "type": "string",
+          "label": "repeated"
+        },
+        "AutocompletePlacesRequest:6": {
+          "name": "language_code",
+          "type": "string",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:7": {
+          "name": "region_code",
+          "type": "string",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:8": {
+          "name": "origin",
+          "type": "google.type.LatLng",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:9": {
+          "name": "input_offset",
+          "type": "int32",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:10": {
+          "name": "include_query_predictions",
+          "type": "bool",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:11": {
+          "name": "session_token",
+          "type": "string",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:12": {
+          "name": "include_pure_service_area_businesses",
+          "type": "bool",
+          "label": ""
+        },
+        "AutocompletePlacesRequest:13": {
+          "name": "include_future_opening_businesses",
+          "type": "bool",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.StringRange:1": {
+          "name": "start_offset",
+          "type": "int32",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.StringRange:2": {
+          "name": "end_offset",
+          "type": "int32",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.FormattableText:1": {
+          "name": "text",
+          "type": "string",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.FormattableText:2": {
+          "name": "matches",
+          "type": "StringRange",
+          "label": "repeated"
+        },
+        "AutocompletePlacesResponse.Suggestion.StructuredFormat:1": {
+          "name": "main_text",
+          "type": "FormattableText",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.StructuredFormat:2": {
+          "name": "secondary_text",
+          "type": "FormattableText",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.PlacePrediction:2": {
+          "name": "place_id",
+          "type": "string",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.PlacePrediction:3": {
+          "name": "text",
+          "type": "FormattableText",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.PlacePrediction:4": {
+          "name": "structured_format",
+          "type": "StructuredFormat",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.PlacePrediction:5": {
+          "name": "types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "AutocompletePlacesResponse.Suggestion.PlacePrediction:6": {
+          "name": "distance_meters",
+          "type": "int32",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.QueryPrediction:1": {
+          "name": "text",
+          "type": "FormattableText",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion.QueryPrediction:2": {
+          "name": "structured_format",
+          "type": "StructuredFormat",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion:1": {
+          "name": "place_prediction",
+          "type": "PlacePrediction",
+          "label": ""
+        },
+        "AutocompletePlacesResponse.Suggestion:2": {
+          "name": "query_prediction",
+          "type": "QueryPrediction",
+          "label": ""
+        },
+        "AutocompletePlacesResponse:1": {
+          "name": "suggestions",
+          "type": "Suggestion",
+          "label": "repeated"
+        }
+      },
+      "rpcs": {
+        "SearchNearby": {
+          "request": "SearchNearbyRequest",
+          "response": "SearchNearbyResponse"
+        },
+        "SearchText": {
+          "request": "SearchTextRequest",
+          "response": "SearchTextResponse"
+        },
+        "GetPhotoMedia": {
+          "request": "GetPhotoMediaRequest",
+          "response": "PhotoMedia"
+        },
+        "GetPlace": {
+          "request": "GetPlaceRequest",
+          "response": "Place"
+        },
+        "AutocompletePlaces": {
+          "request": "AutocompletePlacesRequest",
+          "response": "AutocompletePlacesResponse"
+        }
+      },
+      "imports": [
+        "google/api/annotations.proto",
+        "google/api/client.proto",
+        "google/api/field_behavior.proto",
+        "google/api/resource.proto",
+        "google/geo/type/viewport.proto",
+        "google/maps/places/v1/contextual_content.proto",
+        "google/maps/places/v1/ev_charging.proto",
+        "google/maps/places/v1/geometry.proto",
+        "google/maps/places/v1/place.proto",
+        "google/maps/places/v1/polyline.proto",
+        "google/maps/places/v1/route_modifiers.proto",
+        "google/maps/places/v1/routing_preference.proto",
+        "google/maps/places/v1/routing_summary.proto",
+        "google/maps/places/v1/travel_mode.proto",
+        "google/type/latlng.proto"
+      ],
+      "messages": [
+        "AutocompletePlacesRequest",
+        "AutocompletePlacesRequest.LocationBias",
+        "AutocompletePlacesRequest.LocationRestriction",
+        "AutocompletePlacesResponse",
+        "AutocompletePlacesResponse.Suggestion",
+        "AutocompletePlacesResponse.Suggestion.FormattableText",
+        "AutocompletePlacesResponse.Suggestion.PlacePrediction",
+        "AutocompletePlacesResponse.Suggestion.QueryPrediction",
+        "AutocompletePlacesResponse.Suggestion.StringRange",
+        "AutocompletePlacesResponse.Suggestion.StructuredFormat",
+        "GetPhotoMediaRequest",
+        "GetPlaceRequest",
+        "PhotoMedia",
+        "RoutingParameters",
+        "SearchNearbyRequest",
+        "SearchNearbyRequest.LocationRestriction",
+        "SearchNearbyResponse",
+        "SearchTextRequest",
+        "SearchTextRequest.EVOptions",
+        "SearchTextRequest.LocationBias",
+        "SearchTextRequest.LocationRestriction",
+        "SearchTextRequest.SearchAlongRouteParameters",
+        "SearchTextResponse"
+      ]
+    }
+  },
+  "place.proto": {
+    "revisions": [
+      {
+        "sha": "b342ceb08188900fb1d8a461ae3e6952b5a3356f",
+        "date": "2023-05-08T23:01:37Z",
+        "subject": "feat: Add sanitized protos for Places API",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.AddressComponent:1": {
+                "name": "long_text",
+                "type": "string",
+                "label": ""
+              },
+              "Place.AddressComponent:2": {
+                "name": "short_text",
+                "type": "string",
+                "label": ""
+              },
+              "Place.AddressComponent:3": {
+                "name": "types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "Place.AddressComponent:4": {
+                "name": "language_code",
+                "type": "string",
+                "label": ""
+              },
+              "Place.PlusCode:1": {
+                "name": "global_code",
+                "type": "string",
+                "label": ""
+              },
+              "Place.PlusCode:2": {
+                "name": "compound_code",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:1": {
+                "name": "publish_time",
+                "type": "google.protobuf.Timestamp",
+                "label": ""
+              },
+              "Place.Review:2": {
+                "name": "relative_publish_time_description",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:9": {
+                "name": "text",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.Review:4": {
+                "name": "author",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:5": {
+                "name": "author_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:6": {
+                "name": "author_photo_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:7": {
+                "name": "rating",
+                "type": "double",
+                "label": ""
+              },
+              "Place.Review:10": {
+                "name": "original_language_code",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:11": {
+                "name": "translated",
+                "type": "bool",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:1": {
+                "name": "day",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:2": {
+                "name": "hour",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:3": {
+                "name": "minute",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:4": {
+                "name": "date_deprecated",
+                "type": "string",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:6": {
+                "name": "date",
+                "type": "google.type.Date",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:5": {
+                "name": "truncated",
+                "type": "bool",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod:1": {
+                "name": "open",
+                "type": "OpeningHoursPoint",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod:2": {
+                "name": "close",
+                "type": "OpeningHoursPoint",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:0": {
+                "name": "SECONDARY_HOUR_TYPE_UNSPECIFIED",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:1": {
+                "name": "DRIVE_THROUGH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:2": {
+                "name": "HAPPY_HOUR",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:3": {
+                "name": "DELIVERY",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:4": {
+                "name": "TAKEOUT",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:5": {
+                "name": "KITCHEN",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:6": {
+                "name": "BREAKFAST",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:7": {
+                "name": "LUNCH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:8": {
+                "name": "DINNER",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:9": {
+                "name": "BRUNCH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:10": {
+                "name": "PICKUP",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:11": {
+                "name": "ACCESS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:12": {
+                "name": "SENIOR_HOURS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:13": {
+                "name": "ONLINE_SERVICE_HOURS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SpecialDay:1": {
+                "name": "date",
+                "type": "google.type.Date",
+                "label": ""
+              },
+              "Place.OpeningHours:1": {
+                "name": "open_now",
+                "type": "bool",
+                "label": ""
+              },
+              "Place.OpeningHours:2": {
+                "name": "periods",
+                "type": "OpeningHoursPeriod",
+                "label": "repeated"
+              },
+              "Place.OpeningHours:3": {
+                "name": "weekday_descriptions",
+                "type": "string",
+                "label": "repeated"
+              },
+              "Place.OpeningHours:4": {
+                "name": "secondary_hour_type",
+                "type": "SecondaryHourType",
+                "label": ""
+              },
+              "Place.OpeningHours:5": {
+                "name": "special_days",
+                "type": "SpecialDay",
+                "label": "repeated"
+              },
+              "Place.BusinessStatus:0": {
+                "name": "BUSINESS_STATUS_UNSPECIFIED",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.BusinessStatus:1": {
+                "name": "OPERATIONAL",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.BusinessStatus:2": {
+                "name": "CLOSED_TEMPORARILY",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.BusinessStatus:3": {
+                "name": "CLOSED_PERMANENTLY",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.Attribution:1": {
+                "name": "provider",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Attribution:2": {
+                "name": "provider_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.EditorialSummary:1": {
+                "name": "overview",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place:2": {
+                "name": "id",
+                "type": "string",
+                "label": ""
+              },
+              "Place:31": {
+                "name": "display_name",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place:5": {
+                "name": "types",
+                "type": "string",
+                "label": "repeated"
+              },
+              "Place:7": {
+                "name": "national_phone_number",
+                "type": "string",
+                "label": ""
+              },
+              "Place:8": {
+                "name": "international_phone_number",
+                "type": "string",
+                "label": ""
+              },
+              "Place:9": {
+                "name": "formatted_address",
+                "type": "string",
+                "label": ""
+              },
+              "Place:10": {
+                "name": "address_components",
+                "type": "AddressComponent",
+                "label": "repeated"
+              },
+              "Place:11": {
+                "name": "plus_code",
+                "type": "PlusCode",
+                "label": ""
+              },
+              "Place:12": {
+                "name": "location",
+                "type": "google.type.LatLng",
+                "label": ""
+              },
+              "Place:13": {
+                "name": "viewport",
+                "type": "google.geo.type.Viewport",
+                "label": ""
+              },
+              "Place:14": {
+                "name": "rating",
+                "type": "double",
+                "label": ""
+              },
+              "Place:15": {
+                "name": "google_maps_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place:16": {
+                "name": "website_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place:20": {
+                "name": "reviews",
+                "type": "Review",
+                "label": "repeated"
+              },
+              "Place:21": {
+                "name": "opening_hours",
+                "type": "OpeningHours",
+                "label": ""
+              },
+              "Place:22": {
+                "name": "utc_offset_minutes",
+                "type": "int32",
+                "label": ""
+              },
+              "Place:24": {
+                "name": "adr_format_address",
+                "type": "string",
+                "label": ""
+              },
+              "Place:25": {
+                "name": "business_status",
+                "type": "BusinessStatus",
+                "label": ""
+              },
+              "Place:26": {
+                "name": "price_level",
+                "type": "PriceLevel",
+                "label": ""
+              },
+              "Place:27": {
+                "name": "attributions",
+                "type": "Attribution",
+                "label": "repeated"
+              },
+              "Place:28": {
+                "name": "user_rating_count",
+                "type": "int32",
+                "label": ""
+              },
+              "Place:29": {
+                "name": "icon_mask_base_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place:30": {
+                "name": "icon_background_color",
+                "type": "string",
+                "label": ""
+              },
+              "Place:33": {
+                "name": "takeout",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:34": {
+                "name": "delivery",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:35": {
+                "name": "dine_in",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:36": {
+                "name": "curbside_pickup",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:37": {
+                "name": "wheelchair_accessible_entrance",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:38": {
+                "name": "reservable",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:39": {
+                "name": "serves_breakfast",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:40": {
+                "name": "serves_lunch",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:41": {
+                "name": "serves_dinner",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:42": {
+                "name": "serves_beer",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:43": {
+                "name": "serves_wine",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:44": {
+                "name": "serves_brunch",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:45": {
+                "name": "serves_vegetarian_food",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:46": {
+                "name": "current_opening_hours",
+                "type": "OpeningHours",
+                "label": ""
+              },
+              "Place:47": {
+                "name": "current_secondary_opening_hours",
+                "type": "OpeningHours",
+                "label": "repeated"
+              },
+              "Place:49": {
+                "name": "secondary_opening_hours",
+                "type": "OpeningHours",
+                "label": "repeated"
+              },
+              "Place:48": {
+                "name": "editorial_summary",
+                "type": "EditorialSummary",
+                "label": ""
+              },
+              "PriceLevel:0": {
+                "name": "PRICE_LEVEL_UNSPECIFIED",
+                "type": "enum",
+                "label": ""
+              },
+              "PriceLevel:1": {
+                "name": "FREE",
+                "type": "enum",
+                "label": ""
+              },
+              "PriceLevel:2": {
+                "name": "INEXPENSIVE",
+                "type": "enum",
+                "label": ""
+              },
+              "PriceLevel:3": {
+                "name": "MODERATE",
+                "type": "enum",
+                "label": ""
+              },
+              "PriceLevel:4": {
+                "name": "EXPENSIVE",
+                "type": "enum",
+                "label": ""
+              },
+              "PriceLevel:5": {
+                "name": "VERY_EXPENSIVE",
+                "type": "enum",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/api/field_behavior.proto",
+          "google/geo/type/viewport.proto",
+          "google/protobuf/timestamp.proto",
+          "google/type/date.proto",
+          "google/type/latlng.proto",
+          "google/type/localized_text.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "9b82d83b2f28cd9137ec9d73ddbd50104d86c3e6",
+        "date": "2023-05-11T19:42:45Z",
+        "subject": "chore: update go_package and Go importpath",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "0d6992f1ef2bd9c31a6769f9493ac11d28f7b6a0",
+        "date": "2023-10-23T20:30:22Z",
+        "subject": "feat: new features for Places GA",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.OpeningHours.Period.Point:1": {
+                "name": "day",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.Period.Point:2": {
+                "name": "hour",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.Period.Point:3": {
+                "name": "minute",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.Period.Point:6": {
+                "name": "date",
+                "type": "google.type.Date",
+                "label": ""
+              },
+              "Place.OpeningHours.Period.Point:5": {
+                "name": "truncated",
+                "type": "bool",
+                "label": ""
+              },
+              "Place.OpeningHours.Period:1": {
+                "name": "open",
+                "type": "Point",
+                "label": ""
+              },
+              "Place.OpeningHours.Period:2": {
+                "name": "close",
+                "type": "Point",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:0": {
+                "name": "SECONDARY_HOURS_TYPE_UNSPECIFIED",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:1": {
+                "name": "DRIVE_THROUGH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:2": {
+                "name": "HAPPY_HOUR",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:3": {
+                "name": "DELIVERY",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:4": {
+                "name": "TAKEOUT",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:5": {
+                "name": "KITCHEN",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:6": {
+                "name": "BREAKFAST",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:7": {
+                "name": "LUNCH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:8": {
+                "name": "DINNER",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:9": {
+                "name": "BRUNCH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:10": {
+                "name": "PICKUP",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:11": {
+                "name": "ACCESS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:12": {
+                "name": "SENIOR_HOURS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHoursType:13": {
+                "name": "ONLINE_SERVICE_HOURS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.PaymentOptions:1": {
+                "name": "accepts_credit_cards",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.PaymentOptions:2": {
+                "name": "accepts_debit_cards",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.PaymentOptions:3": {
+                "name": "accepts_cash_only",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.PaymentOptions:4": {
+                "name": "accepts_nfc",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.ParkingOptions:1": {
+                "name": "free_parking_lot",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.ParkingOptions:2": {
+                "name": "paid_parking_lot",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.ParkingOptions:3": {
+                "name": "free_street_parking",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.ParkingOptions:4": {
+                "name": "paid_street_parking",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.ParkingOptions:5": {
+                "name": "valet_parking",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.ParkingOptions:6": {
+                "name": "free_garage_parking",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.ParkingOptions:7": {
+                "name": "paid_garage_parking",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.SubDestination:2": {
+                "name": "id",
+                "type": "string",
+                "label": ""
+              },
+              "Place.AccessibilityOptions:2": {
+                "name": "wheelchair_accessible_entrance",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:1": {
+                "name": "name",
+                "type": "string",
+                "label": ""
+              },
+              "Place:53": {
+                "name": "reviews",
+                "type": "Review",
+                "label": "repeated"
+              },
+              "Place:54": {
+                "name": "photos",
+                "type": "Photo",
+                "label": "repeated"
+              },
+              "Place:52": {
+                "name": "editorial_summary",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place:55": {
+                "name": "outdoor_seating",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:56": {
+                "name": "live_music",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:57": {
+                "name": "menu_for_children",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:58": {
+                "name": "serves_cocktails",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:59": {
+                "name": "serves_dessert",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:60": {
+                "name": "serves_coffee",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:62": {
+                "name": "good_for_children",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:63": {
+                "name": "allows_dogs",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:64": {
+                "name": "restroom",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:65": {
+                "name": "good_for_groups",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:66": {
+                "name": "good_for_watching_sports",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:67": {
+                "name": "payment_options",
+                "type": "PaymentOptions",
+                "label": ""
+              },
+              "Place:70": {
+                "name": "parking_options",
+                "type": "ParkingOptions",
+                "label": ""
+              },
+              "Place:71": {
+                "name": "sub_destinations",
+                "type": "SubDestination",
+                "label": "repeated"
+              },
+              "Place:72": {
+                "name": "accessibility_options",
+                "type": "AccessibilityOptions",
+                "label": "optional"
+              },
+              "Place:78": {
+                "name": "fuel_options",
+                "type": "FuelOptions",
+                "label": ""
+              },
+              "Place:79": {
+                "name": "ev_charge_options",
+                "type": "EVChargeOptions",
+                "label": ""
+              }
+            },
+            "removed": {
+              "Place.Review:1": {
+                "name": "publish_time",
+                "type": "google.protobuf.Timestamp",
+                "label": ""
+              },
+              "Place.Review:2": {
+                "name": "relative_publish_time_description",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:9": {
+                "name": "text",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.Review:4": {
+                "name": "author",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:5": {
+                "name": "author_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:6": {
+                "name": "author_photo_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:7": {
+                "name": "rating",
+                "type": "double",
+                "label": ""
+              },
+              "Place.Review:10": {
+                "name": "original_language_code",
+                "type": "string",
+                "label": ""
+              },
+              "Place.Review:11": {
+                "name": "translated",
+                "type": "bool",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:1": {
+                "name": "day",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:2": {
+                "name": "hour",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:3": {
+                "name": "minute",
+                "type": "int32",
+                "label": "optional"
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:4": {
+                "name": "date_deprecated",
+                "type": "string",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:6": {
+                "name": "date",
+                "type": "google.type.Date",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod.OpeningHoursPoint:5": {
+                "name": "truncated",
+                "type": "bool",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod:1": {
+                "name": "open",
+                "type": "OpeningHoursPoint",
+                "label": ""
+              },
+              "Place.OpeningHours.OpeningHoursPeriod:2": {
+                "name": "close",
+                "type": "OpeningHoursPoint",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:0": {
+                "name": "SECONDARY_HOUR_TYPE_UNSPECIFIED",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:1": {
+                "name": "DRIVE_THROUGH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:2": {
+                "name": "HAPPY_HOUR",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:3": {
+                "name": "DELIVERY",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:4": {
+                "name": "TAKEOUT",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:5": {
+                "name": "KITCHEN",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:6": {
+                "name": "BREAKFAST",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:7": {
+                "name": "LUNCH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:8": {
+                "name": "DINNER",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:9": {
+                "name": "BRUNCH",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:10": {
+                "name": "PICKUP",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:11": {
+                "name": "ACCESS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:12": {
+                "name": "SENIOR_HOURS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.OpeningHours.SecondaryHourType:13": {
+                "name": "ONLINE_SERVICE_HOURS",
+                "type": "enum",
+                "label": ""
+              },
+              "Place.EditorialSummary:1": {
+                "name": "overview",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place:20": {
+                "name": "reviews",
+                "type": "Review",
+                "label": "repeated"
+              },
+              "Place:37": {
+                "name": "wheelchair_accessible_entrance",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:48": {
+                "name": "editorial_summary",
+                "type": "EditorialSummary",
+                "label": ""
+              }
+            },
+            "changed": {
+              "Place.OpeningHours:1": {
+                "before": {
+                  "name": "open_now",
+                  "type": "bool",
+                  "label": ""
+                },
+                "after": {
+                  "name": "open_now",
+                  "type": "bool",
+                  "label": "optional"
+                }
+              },
+              "Place.OpeningHours:2": {
+                "before": {
+                  "name": "periods",
+                  "type": "OpeningHoursPeriod",
+                  "label": "repeated"
+                },
+                "after": {
+                  "name": "periods",
+                  "type": "Period",
+                  "label": "repeated"
+                }
+              },
+              "Place.OpeningHours:4": {
+                "before": {
+                  "name": "secondary_hour_type",
+                  "type": "SecondaryHourType",
+                  "label": ""
+                },
+                "after": {
+                  "name": "secondary_hours_type",
+                  "type": "SecondaryHoursType",
+                  "label": ""
+                }
+              },
+              "Place:21": {
+                "before": {
+                  "name": "opening_hours",
+                  "type": "OpeningHours",
+                  "label": ""
+                },
+                "after": {
+                  "name": "regular_opening_hours",
+                  "type": "OpeningHours",
+                  "label": ""
+                }
+              },
+              "Place:22": {
+                "before": {
+                  "name": "utc_offset_minutes",
+                  "type": "int32",
+                  "label": ""
+                },
+                "after": {
+                  "name": "utc_offset_minutes",
+                  "type": "int32",
+                  "label": "optional"
+                }
+              },
+              "Place:28": {
+                "before": {
+                  "name": "user_rating_count",
+                  "type": "int32",
+                  "label": ""
+                },
+                "after": {
+                  "name": "user_rating_count",
+                  "type": "int32",
+                  "label": "optional"
+                }
+              },
+              "Place:49": {
+                "before": {
+                  "name": "secondary_opening_hours",
+                  "type": "OpeningHours",
+                  "label": "repeated"
+                },
+                "after": {
+                  "name": "regular_secondary_opening_hours",
+                  "type": "OpeningHours",
+                  "label": "repeated"
+                }
+              },
+              "PriceLevel:1": {
+                "before": {
+                  "name": "FREE",
+                  "type": "enum",
+                  "label": ""
+                },
+                "after": {
+                  "name": "PRICE_LEVEL_FREE",
+                  "type": "enum",
+                  "label": ""
+                }
+              },
+              "PriceLevel:2": {
+                "before": {
+                  "name": "INEXPENSIVE",
+                  "type": "enum",
+                  "label": ""
+                },
+                "after": {
+                  "name": "PRICE_LEVEL_INEXPENSIVE",
+                  "type": "enum",
+                  "label": ""
+                }
+              },
+              "PriceLevel:3": {
+                "before": {
+                  "name": "MODERATE",
+                  "type": "enum",
+                  "label": ""
+                },
+                "after": {
+                  "name": "PRICE_LEVEL_MODERATE",
+                  "type": "enum",
+                  "label": ""
+                }
+              },
+              "PriceLevel:4": {
+                "before": {
+                  "name": "EXPENSIVE",
+                  "type": "enum",
+                  "label": ""
+                },
+                "after": {
+                  "name": "PRICE_LEVEL_EXPENSIVE",
+                  "type": "enum",
+                  "label": ""
+                }
+              },
+              "PriceLevel:5": {
+                "before": {
+                  "name": "VERY_EXPENSIVE",
+                  "type": "enum",
+                  "label": ""
+                },
+                "after": {
+                  "name": "PRICE_LEVEL_VERY_EXPENSIVE",
+                  "type": "enum",
+                  "label": ""
+                }
+              }
+            }
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/api/resource.proto",
+          "google/maps/places/v1/ev_charging.proto",
+          "google/maps/places/v1/fuel_options.proto",
+          "google/maps/places/v1/photo.proto",
+          "google/maps/places/v1/review.proto"
+        ],
+        "imports_removed": [
+          "google/protobuf/timestamp.proto"
+        ]
+      },
+      {
+        "sha": "fe383674a9f63842ea07cd7671ca9020add41e98",
+        "date": "2023-12-07T19:16:27Z",
+        "subject": "docs: change comments for some fields in Places API",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.AccessibilityOptions:1": {
+                "name": "wheelchair_accessible_parking",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.AccessibilityOptions:3": {
+                "name": "wheelchair_accessible_restroom",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place.AccessibilityOptions:4": {
+                "name": "wheelchair_accessible_seating",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:50": {
+                "name": "primary_type",
+                "type": "string",
+                "label": ""
+              },
+              "Place:32": {
+                "name": "primary_type_display_name",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place:51": {
+                "name": "short_formatted_address",
+                "type": "string",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": [
+          "google/api/field_behavior.proto"
+        ]
+      },
+      {
+        "sha": "3049b76008977b1faa13d5c7b861c744ba4be0e4",
+        "date": "2024-02-19T01:32:30Z",
+        "subject": "feat: add AutoComplete API",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "828b4baa380da8c487a66bc9c54bae80d51dc974",
+        "date": "2024-03-29T19:52:27Z",
+        "subject": "docs: Fix typo in PriceLevel enum",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "5db2bbe911db5a01c6a7564f78e84f8116de91d3",
+        "date": "2024-04-08T21:40:44Z",
+        "subject": "docs: Fix designation of Text Search",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "67f6018de5b6b17f0c4d522214842a91b8fe6856",
+        "date": "2024-04-29T21:44:11Z",
+        "subject": "docs: update comment of Places API",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "badabdc603da74644f379ab4a5a35cb34eac1a27",
+        "date": "2024-05-17T17:20:43Z",
+        "subject": "feat: add `generative_summary` and `area_summary` for place summaries",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.GenerativeSummary:1": {
+                "name": "overview",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.GenerativeSummary:2": {
+                "name": "description",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.GenerativeSummary:3": {
+                "name": "references",
+                "type": "References",
+                "label": ""
+              },
+              "Place.AreaSummary:4": {
+                "name": "content_blocks",
+                "type": "ContentBlock",
+                "label": "repeated"
+              },
+              "Place:80": {
+                "name": "generative_summary",
+                "type": "GenerativeSummary",
+                "label": ""
+              },
+              "Place:81": {
+                "name": "area_summary",
+                "type": "AreaSummary",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/maps/places/v1/content_block.proto",
+          "google/maps/places/v1/reference.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "42219196a8f02e2e17198ad88f4369324dfe1f09",
+        "date": "2024-09-17T23:56:57Z",
+        "subject": "feat: add `routing_parameters` to SearchNearbyRequest and SearchTextRequest",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "e7084f34ebedd95e45a67893450a304bbebab99a",
+        "date": "2024-11-08T17:05:58Z",
+        "subject": "feat: update attributes in Places API",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.OpeningHours:6": {
+                "name": "next_open_time",
+                "type": "google.protobuf.Timestamp",
+                "label": ""
+              },
+              "Place.OpeningHours:7": {
+                "name": "next_close_time",
+                "type": "google.protobuf.Timestamp",
+                "label": ""
+              },
+              "Place.ContainingPlace:2": {
+                "name": "id",
+                "type": "string",
+                "label": ""
+              },
+              "Place:82": {
+                "name": "containing_places",
+                "type": "ContainingPlace",
+                "label": "repeated"
+              },
+              "Place:83": {
+                "name": "pure_service_area_business",
+                "type": "bool",
+                "label": "optional"
+              },
+              "Place:86": {
+                "name": "price_range",
+                "type": "PriceRange",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/maps/places/v1/price_range.proto",
+          "google/protobuf/timestamp.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "9415ba048aa587b1b2df2b96fc00aa009c831597",
+        "date": "2025-02-28T15:24:55Z",
+        "subject": "chore: update copyright year for auto-generated protos",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "b3d8e7d376b864efeef6e6ee15805763dfa2b47d",
+        "date": "2025-03-10T18:07:43Z",
+        "subject": "docs: Change comments in some fields in Places API",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place:90": {
+                "name": "postal_address",
+                "type": "google.type.PostalAddress",
+                "label": ""
+              },
+              "Place:88": {
+                "name": "time_zone",
+                "type": "google.type.TimeZone",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/type/datetime.proto",
+          "google/type/postal_address.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "6942862f40d7a65b8e65ec491605d90d48458eaa",
+        "date": "2025-05-13T01:23:12Z",
+        "subject": "fix!: An existing field `description` is removed from message `.google.maps.places.v1.Place`",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.GenerativeSummary:4": {
+                "name": "overview_flag_content_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.GenerativeSummary:6": {
+                "name": "disclosure_text",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.ReviewSummary:1": {
+                "name": "text",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.ReviewSummary:2": {
+                "name": "flag_content_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.ReviewSummary:3": {
+                "name": "disclosure_text",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.EvChargeAmenitySummary:1": {
+                "name": "overview",
+                "type": "ContentBlock",
+                "label": ""
+              },
+              "Place.EvChargeAmenitySummary:2": {
+                "name": "coffee",
+                "type": "ContentBlock",
+                "label": ""
+              },
+              "Place.EvChargeAmenitySummary:3": {
+                "name": "restaurant",
+                "type": "ContentBlock",
+                "label": ""
+              },
+              "Place.EvChargeAmenitySummary:4": {
+                "name": "store",
+                "type": "ContentBlock",
+                "label": ""
+              },
+              "Place.EvChargeAmenitySummary:5": {
+                "name": "flag_content_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.EvChargeAmenitySummary:6": {
+                "name": "disclosure_text",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.NeighborhoodSummary:1": {
+                "name": "overview",
+                "type": "ContentBlock",
+                "label": ""
+              },
+              "Place.NeighborhoodSummary:2": {
+                "name": "description",
+                "type": "ContentBlock",
+                "label": ""
+              },
+              "Place.NeighborhoodSummary:3": {
+                "name": "flag_content_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.NeighborhoodSummary:4": {
+                "name": "disclosure_text",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place:84": {
+                "name": "address_descriptor",
+                "type": "AddressDescriptor",
+                "label": ""
+              },
+              "Place:87": {
+                "name": "review_summary",
+                "type": "ReviewSummary",
+                "label": ""
+              },
+              "Place:89": {
+                "name": "ev_charge_amenity_summary",
+                "type": "EvChargeAmenitySummary",
+                "label": ""
+              },
+              "Place:91": {
+                "name": "neighborhood_summary",
+                "type": "NeighborhoodSummary",
+                "label": ""
+              }
+            },
+            "removed": {
+              "Place.GenerativeSummary:2": {
+                "name": "description",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place.GenerativeSummary:3": {
+                "name": "references",
+                "type": "References",
+                "label": ""
+              },
+              "Place.AreaSummary:4": {
+                "name": "content_blocks",
+                "type": "ContentBlock",
+                "label": "repeated"
+              },
+              "Place:81": {
+                "name": "area_summary",
+                "type": "AreaSummary",
+                "label": ""
+              }
+            },
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/maps/places/v1/address_descriptor.proto"
+        ],
+        "imports_removed": [
+          "google/maps/places/v1/reference.proto"
+        ]
+      },
+      {
+        "sha": "f37bfb8159ea687e6c2a6b587f5cf1dada04b9f8",
+        "date": "2025-06-30T22:54:23Z",
+        "subject": "docs: clarify behavior of primary types and weekday text",
+        "delta": {
+          "fields": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "1b5c44879f3281d05731a0bf3fc0345ff4463eed",
+        "date": "2025-10-20T21:33:55Z",
+        "subject": "docs: Change comments in some fields in Places API",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.ReviewSummary:4": {
+                "name": "reviews_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place:93": {
+                "name": "moved_place",
+                "type": "string",
+                "label": ""
+              },
+              "Place:94": {
+                "name": "moved_place_id",
+                "type": "string",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "b61fb21bbac838de7f55cf2c60d371a47fc2799e",
+        "date": "2025-10-22T21:53:34Z",
+        "subject": "feat: Add Review.visitDate field to indicate when the review author visited",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.ConsumerAlert.Details.Link:1": {
+                "name": "title",
+                "type": "string",
+                "label": ""
+              },
+              "Place.ConsumerAlert.Details.Link:2": {
+                "name": "uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.ConsumerAlert.Details:1": {
+                "name": "title",
+                "type": "string",
+                "label": ""
+              },
+              "Place.ConsumerAlert.Details:2": {
+                "name": "description",
+                "type": "string",
+                "label": ""
+              },
+              "Place.ConsumerAlert.Details:3": {
+                "name": "about_link",
+                "type": "Link",
+                "label": ""
+              },
+              "Place.ConsumerAlert:1": {
+                "name": "overview",
+                "type": "string",
+                "label": ""
+              },
+              "Place.ConsumerAlert:2": {
+                "name": "details",
+                "type": "Details",
+                "label": ""
+              },
+              "Place.ConsumerAlert:3": {
+                "name": "language_code",
+                "type": "string",
+                "label": ""
+              },
+              "Place:92": {
+                "name": "consumer_alert",
+                "type": "ConsumerAlert",
+                "label": ""
+              }
+            },
+            "removed": {
+              "Place:93": {
+                "name": "moved_place",
+                "type": "string",
+                "label": ""
+              }
+            },
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "6eead6ed94bddc12fe22189880a0b8f722c70478",
+        "date": "2026-02-12T21:21:53Z",
+        "subject": "feat: Add `googleMapsTypeLabel` field to show type information on Google Maps",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.GoogleMapsLinks:1": {
+                "name": "directions_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.GoogleMapsLinks:2": {
+                "name": "place_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.GoogleMapsLinks:3": {
+                "name": "write_a_review_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.GoogleMapsLinks:4": {
+                "name": "reviews_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place.GoogleMapsLinks:5": {
+                "name": "photos_uri",
+                "type": "string",
+                "label": ""
+              },
+              "Place:96": {
+                "name": "google_maps_type_label",
+                "type": "google.type.LocalizedText",
+                "label": ""
+              },
+              "Place:85": {
+                "name": "google_maps_links",
+                "type": "GoogleMapsLinks",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "6ee7c04a487d4667e3c27c99ec0ce94c730bc311",
+        "date": "2026-03-18T17:43:29Z",
+        "subject": "feat: add a new business status `FUTURE_OPENING` for places,",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place.BusinessStatus:4": {
+                "name": "FUTURE_OPENING",
+                "type": "enum",
+                "label": ""
+              },
+              "Place:95": {
+                "name": "opening_date",
+                "type": "google.type.Date",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      },
+      {
+        "sha": "fd712deaa9f3bd03f3a0ffc285f86af4f318ca4e",
+        "date": "2026-05-26T23:34:03Z",
+        "subject": "feat: add transit_station data to Places API (New)",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place:98": {
+                "name": "transit_station",
+                "type": "TransitStation",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [
+          "google/maps/places/v1/transit.proto"
+        ],
+        "imports_removed": []
+      },
+      {
+        "sha": "7d7ee2b7e041e28a3f207fd77180133f0701b9e3",
+        "date": "2026-12-10T19:13:08Z",
+        "subject": "feat: add dark_icon_background_color field to Place",
+        "delta": {
+          "fields": {
+            "added": {
+              "Place:102": {
+                "name": "dark_icon_background_color",
+                "type": "string",
+                "label": ""
+              }
+            },
+            "removed": {},
+            "changed": {}
+          },
+          "rpcs": {
+            "added": {},
+            "removed": {},
+            "changed": {}
+          }
+        },
+        "imports_added": [],
+        "imports_removed": []
+      }
+    ],
+    "latest": {
+      "fields": {
+        "Place.AddressComponent:1": {
+          "name": "long_text",
+          "type": "string",
+          "label": ""
+        },
+        "Place.AddressComponent:2": {
+          "name": "short_text",
+          "type": "string",
+          "label": ""
+        },
+        "Place.AddressComponent:3": {
+          "name": "types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "Place.AddressComponent:4": {
+          "name": "language_code",
+          "type": "string",
+          "label": ""
+        },
+        "Place.PlusCode:1": {
+          "name": "global_code",
+          "type": "string",
+          "label": ""
+        },
+        "Place.PlusCode:2": {
+          "name": "compound_code",
+          "type": "string",
+          "label": ""
+        },
+        "Place.OpeningHours.Period.Point:1": {
+          "name": "day",
+          "type": "int32",
+          "label": "optional"
+        },
+        "Place.OpeningHours.Period.Point:2": {
+          "name": "hour",
+          "type": "int32",
+          "label": "optional"
+        },
+        "Place.OpeningHours.Period.Point:3": {
+          "name": "minute",
+          "type": "int32",
+          "label": "optional"
+        },
+        "Place.OpeningHours.Period.Point:6": {
+          "name": "date",
+          "type": "google.type.Date",
+          "label": ""
+        },
+        "Place.OpeningHours.Period.Point:5": {
+          "name": "truncated",
+          "type": "bool",
+          "label": ""
+        },
+        "Place.OpeningHours.Period:1": {
+          "name": "open",
+          "type": "Point",
+          "label": ""
+        },
+        "Place.OpeningHours.Period:2": {
+          "name": "close",
+          "type": "Point",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:0": {
+          "name": "SECONDARY_HOURS_TYPE_UNSPECIFIED",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:1": {
+          "name": "DRIVE_THROUGH",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:2": {
+          "name": "HAPPY_HOUR",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:3": {
+          "name": "DELIVERY",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:4": {
+          "name": "TAKEOUT",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:5": {
+          "name": "KITCHEN",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:6": {
+          "name": "BREAKFAST",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:7": {
+          "name": "LUNCH",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:8": {
+          "name": "DINNER",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:9": {
+          "name": "BRUNCH",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:10": {
+          "name": "PICKUP",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:11": {
+          "name": "ACCESS",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:12": {
+          "name": "SENIOR_HOURS",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SecondaryHoursType:13": {
+          "name": "ONLINE_SERVICE_HOURS",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.OpeningHours.SpecialDay:1": {
+          "name": "date",
+          "type": "google.type.Date",
+          "label": ""
+        },
+        "Place.OpeningHours:1": {
+          "name": "open_now",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.OpeningHours:2": {
+          "name": "periods",
+          "type": "Period",
+          "label": "repeated"
+        },
+        "Place.OpeningHours:3": {
+          "name": "weekday_descriptions",
+          "type": "string",
+          "label": "repeated"
+        },
+        "Place.OpeningHours:4": {
+          "name": "secondary_hours_type",
+          "type": "SecondaryHoursType",
+          "label": ""
+        },
+        "Place.OpeningHours:5": {
+          "name": "special_days",
+          "type": "SpecialDay",
+          "label": "repeated"
+        },
+        "Place.OpeningHours:6": {
+          "name": "next_open_time",
+          "type": "google.protobuf.Timestamp",
+          "label": ""
+        },
+        "Place.OpeningHours:7": {
+          "name": "next_close_time",
+          "type": "google.protobuf.Timestamp",
+          "label": ""
+        },
+        "Place.BusinessStatus:0": {
+          "name": "BUSINESS_STATUS_UNSPECIFIED",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.BusinessStatus:1": {
+          "name": "OPERATIONAL",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.BusinessStatus:2": {
+          "name": "CLOSED_TEMPORARILY",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.BusinessStatus:3": {
+          "name": "CLOSED_PERMANENTLY",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.BusinessStatus:4": {
+          "name": "FUTURE_OPENING",
+          "type": "enum",
+          "label": ""
+        },
+        "Place.Attribution:1": {
+          "name": "provider",
+          "type": "string",
+          "label": ""
+        },
+        "Place.Attribution:2": {
+          "name": "provider_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.PaymentOptions:1": {
+          "name": "accepts_credit_cards",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.PaymentOptions:2": {
+          "name": "accepts_debit_cards",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.PaymentOptions:3": {
+          "name": "accepts_cash_only",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.PaymentOptions:4": {
+          "name": "accepts_nfc",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.ParkingOptions:1": {
+          "name": "free_parking_lot",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.ParkingOptions:2": {
+          "name": "paid_parking_lot",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.ParkingOptions:3": {
+          "name": "free_street_parking",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.ParkingOptions:4": {
+          "name": "paid_street_parking",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.ParkingOptions:5": {
+          "name": "valet_parking",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.ParkingOptions:6": {
+          "name": "free_garage_parking",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.ParkingOptions:7": {
+          "name": "paid_garage_parking",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.SubDestination:2": {
+          "name": "id",
+          "type": "string",
+          "label": ""
+        },
+        "Place.AccessibilityOptions:1": {
+          "name": "wheelchair_accessible_parking",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.AccessibilityOptions:2": {
+          "name": "wheelchair_accessible_entrance",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.AccessibilityOptions:3": {
+          "name": "wheelchair_accessible_restroom",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.AccessibilityOptions:4": {
+          "name": "wheelchair_accessible_seating",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place.GenerativeSummary:1": {
+          "name": "overview",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place.GenerativeSummary:4": {
+          "name": "overview_flag_content_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.GenerativeSummary:6": {
+          "name": "disclosure_text",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place.ContainingPlace:2": {
+          "name": "id",
+          "type": "string",
+          "label": ""
+        },
+        "Place.GoogleMapsLinks:1": {
+          "name": "directions_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.GoogleMapsLinks:2": {
+          "name": "place_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.GoogleMapsLinks:3": {
+          "name": "write_a_review_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.GoogleMapsLinks:4": {
+          "name": "reviews_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.GoogleMapsLinks:5": {
+          "name": "photos_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.ReviewSummary:1": {
+          "name": "text",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place.ReviewSummary:2": {
+          "name": "flag_content_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.ReviewSummary:3": {
+          "name": "disclosure_text",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place.ReviewSummary:4": {
+          "name": "reviews_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.EvChargeAmenitySummary:1": {
+          "name": "overview",
+          "type": "ContentBlock",
+          "label": ""
+        },
+        "Place.EvChargeAmenitySummary:2": {
+          "name": "coffee",
+          "type": "ContentBlock",
+          "label": ""
+        },
+        "Place.EvChargeAmenitySummary:3": {
+          "name": "restaurant",
+          "type": "ContentBlock",
+          "label": ""
+        },
+        "Place.EvChargeAmenitySummary:4": {
+          "name": "store",
+          "type": "ContentBlock",
+          "label": ""
+        },
+        "Place.EvChargeAmenitySummary:5": {
+          "name": "flag_content_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.EvChargeAmenitySummary:6": {
+          "name": "disclosure_text",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place.NeighborhoodSummary:1": {
+          "name": "overview",
+          "type": "ContentBlock",
+          "label": ""
+        },
+        "Place.NeighborhoodSummary:2": {
+          "name": "description",
+          "type": "ContentBlock",
+          "label": ""
+        },
+        "Place.NeighborhoodSummary:3": {
+          "name": "flag_content_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.NeighborhoodSummary:4": {
+          "name": "disclosure_text",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place.ConsumerAlert.Details.Link:1": {
+          "name": "title",
+          "type": "string",
+          "label": ""
+        },
+        "Place.ConsumerAlert.Details.Link:2": {
+          "name": "uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place.ConsumerAlert.Details:1": {
+          "name": "title",
+          "type": "string",
+          "label": ""
+        },
+        "Place.ConsumerAlert.Details:2": {
+          "name": "description",
+          "type": "string",
+          "label": ""
+        },
+        "Place.ConsumerAlert.Details:3": {
+          "name": "about_link",
+          "type": "Link",
+          "label": ""
+        },
+        "Place.ConsumerAlert:1": {
+          "name": "overview",
+          "type": "string",
+          "label": ""
+        },
+        "Place.ConsumerAlert:2": {
+          "name": "details",
+          "type": "Details",
+          "label": ""
+        },
+        "Place.ConsumerAlert:3": {
+          "name": "language_code",
+          "type": "string",
+          "label": ""
+        },
+        "Place:1": {
+          "name": "name",
+          "type": "string",
+          "label": ""
+        },
+        "Place:2": {
+          "name": "id",
+          "type": "string",
+          "label": ""
+        },
+        "Place:31": {
+          "name": "display_name",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place:5": {
+          "name": "types",
+          "type": "string",
+          "label": "repeated"
+        },
+        "Place:50": {
+          "name": "primary_type",
+          "type": "string",
+          "label": ""
+        },
+        "Place:32": {
+          "name": "primary_type_display_name",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place:96": {
+          "name": "google_maps_type_label",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place:7": {
+          "name": "national_phone_number",
+          "type": "string",
+          "label": ""
+        },
+        "Place:8": {
+          "name": "international_phone_number",
+          "type": "string",
+          "label": ""
+        },
+        "Place:9": {
+          "name": "formatted_address",
+          "type": "string",
+          "label": ""
+        },
+        "Place:51": {
+          "name": "short_formatted_address",
+          "type": "string",
+          "label": ""
+        },
+        "Place:90": {
+          "name": "postal_address",
+          "type": "google.type.PostalAddress",
+          "label": ""
+        },
+        "Place:10": {
+          "name": "address_components",
+          "type": "AddressComponent",
+          "label": "repeated"
+        },
+        "Place:11": {
+          "name": "plus_code",
+          "type": "PlusCode",
+          "label": ""
+        },
+        "Place:12": {
+          "name": "location",
+          "type": "google.type.LatLng",
+          "label": ""
+        },
+        "Place:13": {
+          "name": "viewport",
+          "type": "google.geo.type.Viewport",
+          "label": ""
+        },
+        "Place:14": {
+          "name": "rating",
+          "type": "double",
+          "label": ""
+        },
+        "Place:15": {
+          "name": "google_maps_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place:16": {
+          "name": "website_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place:53": {
+          "name": "reviews",
+          "type": "Review",
+          "label": "repeated"
+        },
+        "Place:21": {
+          "name": "regular_opening_hours",
+          "type": "OpeningHours",
+          "label": ""
+        },
+        "Place:22": {
+          "name": "utc_offset_minutes",
+          "type": "int32",
+          "label": "optional"
+        },
+        "Place:88": {
+          "name": "time_zone",
+          "type": "google.type.TimeZone",
+          "label": ""
+        },
+        "Place:54": {
+          "name": "photos",
+          "type": "Photo",
+          "label": "repeated"
+        },
+        "Place:24": {
+          "name": "adr_format_address",
+          "type": "string",
+          "label": ""
+        },
+        "Place:25": {
+          "name": "business_status",
+          "type": "BusinessStatus",
+          "label": ""
+        },
+        "Place:95": {
+          "name": "opening_date",
+          "type": "google.type.Date",
+          "label": ""
+        },
+        "Place:26": {
+          "name": "price_level",
+          "type": "PriceLevel",
+          "label": ""
+        },
+        "Place:27": {
+          "name": "attributions",
+          "type": "Attribution",
+          "label": "repeated"
+        },
+        "Place:28": {
+          "name": "user_rating_count",
+          "type": "int32",
+          "label": "optional"
+        },
+        "Place:29": {
+          "name": "icon_mask_base_uri",
+          "type": "string",
+          "label": ""
+        },
+        "Place:30": {
+          "name": "icon_background_color",
+          "type": "string",
+          "label": ""
+        },
+        "Place:102": {
+          "name": "dark_icon_background_color",
+          "type": "string",
+          "label": ""
+        },
+        "Place:33": {
+          "name": "takeout",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:34": {
+          "name": "delivery",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:35": {
+          "name": "dine_in",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:36": {
+          "name": "curbside_pickup",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:38": {
+          "name": "reservable",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:39": {
+          "name": "serves_breakfast",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:40": {
+          "name": "serves_lunch",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:41": {
+          "name": "serves_dinner",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:42": {
+          "name": "serves_beer",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:43": {
+          "name": "serves_wine",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:44": {
+          "name": "serves_brunch",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:45": {
+          "name": "serves_vegetarian_food",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:46": {
+          "name": "current_opening_hours",
+          "type": "OpeningHours",
+          "label": ""
+        },
+        "Place:47": {
+          "name": "current_secondary_opening_hours",
+          "type": "OpeningHours",
+          "label": "repeated"
+        },
+        "Place:49": {
+          "name": "regular_secondary_opening_hours",
+          "type": "OpeningHours",
+          "label": "repeated"
+        },
+        "Place:52": {
+          "name": "editorial_summary",
+          "type": "google.type.LocalizedText",
+          "label": ""
+        },
+        "Place:55": {
+          "name": "outdoor_seating",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:56": {
+          "name": "live_music",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:57": {
+          "name": "menu_for_children",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:58": {
+          "name": "serves_cocktails",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:59": {
+          "name": "serves_dessert",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:60": {
+          "name": "serves_coffee",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:62": {
+          "name": "good_for_children",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:63": {
+          "name": "allows_dogs",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:64": {
+          "name": "restroom",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:65": {
+          "name": "good_for_groups",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:66": {
+          "name": "good_for_watching_sports",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:67": {
+          "name": "payment_options",
+          "type": "PaymentOptions",
+          "label": ""
+        },
+        "Place:70": {
+          "name": "parking_options",
+          "type": "ParkingOptions",
+          "label": ""
+        },
+        "Place:71": {
+          "name": "sub_destinations",
+          "type": "SubDestination",
+          "label": "repeated"
+        },
+        "Place:72": {
+          "name": "accessibility_options",
+          "type": "AccessibilityOptions",
+          "label": "optional"
+        },
+        "Place:78": {
+          "name": "fuel_options",
+          "type": "FuelOptions",
+          "label": ""
+        },
+        "Place:79": {
+          "name": "ev_charge_options",
+          "type": "EVChargeOptions",
+          "label": ""
+        },
+        "Place:80": {
+          "name": "generative_summary",
+          "type": "GenerativeSummary",
+          "label": ""
+        },
+        "Place:82": {
+          "name": "containing_places",
+          "type": "ContainingPlace",
+          "label": "repeated"
+        },
+        "Place:83": {
+          "name": "pure_service_area_business",
+          "type": "bool",
+          "label": "optional"
+        },
+        "Place:84": {
+          "name": "address_descriptor",
+          "type": "AddressDescriptor",
+          "label": ""
+        },
+        "Place:85": {
+          "name": "google_maps_links",
+          "type": "GoogleMapsLinks",
+          "label": ""
+        },
+        "Place:86": {
+          "name": "price_range",
+          "type": "PriceRange",
+          "label": ""
+        },
+        "Place:87": {
+          "name": "review_summary",
+          "type": "ReviewSummary",
+          "label": ""
+        },
+        "Place:89": {
+          "name": "ev_charge_amenity_summary",
+          "type": "EvChargeAmenitySummary",
+          "label": ""
+        },
+        "Place:91": {
+          "name": "neighborhood_summary",
+          "type": "NeighborhoodSummary",
+          "label": ""
+        },
+        "Place:92": {
+          "name": "consumer_alert",
+          "type": "ConsumerAlert",
+          "label": ""
+        },
+        "Place:94": {
+          "name": "moved_place_id",
+          "type": "string",
+          "label": ""
+        },
+        "Place:98": {
+          "name": "transit_station",
+          "type": "TransitStation",
+          "label": ""
+        },
+        "PriceLevel:0": {
+          "name": "PRICE_LEVEL_UNSPECIFIED",
+          "type": "enum",
+          "label": ""
+        },
+        "PriceLevel:1": {
+          "name": "PRICE_LEVEL_FREE",
+          "type": "enum",
+          "label": ""
+        },
+        "PriceLevel:2": {
+          "name": "PRICE_LEVEL_INEXPENSIVE",
+          "type": "enum",
+          "label": ""
+        },
+        "PriceLevel:3": {
+          "name": "PRICE_LEVEL_MODERATE",
+          "type": "enum",
+          "label": ""
+        },
+        "PriceLevel:4": {
+          "name": "PRICE_LEVEL_EXPENSIVE",
+          "type": "enum",
+          "label": ""
+        },
+        "PriceLevel:5": {
+          "name": "PRICE_LEVEL_VERY_EXPENSIVE",
+          "type": "enum",
+          "label": ""
+        }
+      },
+      "rpcs": {},
+      "imports": [
+        "google/api/resource.proto",
+        "google/geo/type/viewport.proto",
+        "google/maps/places/v1/address_descriptor.proto",
+        "google/maps/places/v1/content_block.proto",
+        "google/maps/places/v1/ev_charging.proto",
+        "google/maps/places/v1/fuel_options.proto",
+        "google/maps/places/v1/photo.proto",
+        "google/maps/places/v1/price_range.proto",
+        "google/maps/places/v1/review.proto",
+        "google/maps/places/v1/transit.proto",
+        "google/protobuf/timestamp.proto",
+        "google/type/date.proto",
+        "google/type/datetime.proto",
+        "google/type/latlng.proto",
+        "google/type/localized_text.proto",
+        "google/type/postal_address.proto"
+      ],
+      "messages": [
+        "Place",
+        "Place.AccessibilityOptions",
+        "Place.AddressComponent",
+        "Place.Attribution",
+        "Place.ConsumerAlert",
+        "Place.ConsumerAlert.Details",
+        "Place.ConsumerAlert.Details.Link",
+        "Place.ContainingPlace",
+        "Place.EvChargeAmenitySummary",
+        "Place.GenerativeSummary",
+        "Place.GoogleMapsLinks",
+        "Place.NeighborhoodSummary",
+        "Place.OpeningHours",
+        "Place.OpeningHours.Period",
+        "Place.OpeningHours.Period.Point",
+        "Place.OpeningHours.SpecialDay",
+        "Place.ParkingOptions",
+        "Place.PaymentOptions",
+        "Place.PlusCode",
+        "Place.ReviewSummary",
+        "Place.SubDestination"
+      ]
+    }
+  }
+}
